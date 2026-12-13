@@ -1,5 +1,3 @@
-# python-security-lab
-Description: Learning Python for cybersecurity: small security tools built week by week
 # Python Security Lab
 
 I work in cybersecurity and I'm learning Python by building small security tools, one a week.
