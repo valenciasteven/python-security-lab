@@ -1,0 +1,1 @@
+- 2026-12-13: Set up Python, VS Code and git. Wrote my first script using f-strings.
