@@ -19,12 +19,29 @@ for char in password:
     else:
         has_symbol = True
 
-if not length_ok:
-    print("Password must be at least 12 characters long.")
+checks = {
+    "At least 12 characters": length_ok,
+    "Uppercase letter": has_upper,
+    "Lowercase letter": has_lower,
+    "Digit": has_digit,
+    "Symbol": has_symbol
+}
 
-print(f"length: {len(password)}")
-print(f"has_upper: {has_upper}")
-print(f"has_lower: {has_lower}")
-print(f"has_digit: {has_digit}")
-print(f"has_symbol: {has_symbol}")
+score = 0
+for check, passed in checks.items():
+    if passed:
+        score += 1
+        print(f"[PASS] {check}")
+    else:
+        print(f"[FAIL] {check}")
 
+print(f"Password score: {score}/{len(checks)}")
+
+if score == 5:
+    rating = "Strong"
+elif score >= 3:
+    rating = "Medium"
+else:
+    rating = "Weak"
+
+print(f"Rating: {rating}")
