@@ -15,6 +15,14 @@ for loops, if/elif/else, dictionaries, lists, the 'in' operator
 Password to check: 
 example output:
 
+## Run it
+```
+python3 checker.py
+```
+
+## Example output
+```
+Password to check:
 [FAIL] At least 12 characters
 [FAIL] Uppercase letter
 [PASS] Lowercase letter
@@ -24,3 +32,4 @@ Password score: 1/5
 [WARN] Contains a common pattern ('password' or '123').
 [WARN] This password is on the common passwords list.
 Rating: Weak
+```
