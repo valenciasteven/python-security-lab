@@ -1,1 +1,2 @@
 - 2026-12-13: Set up Python, VS Code and git. Wrote my first script using f-strings.
+- 2026-12-18: Built a password strength checker (loops, dictionaries, lists, getpass).
