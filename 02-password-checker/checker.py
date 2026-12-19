@@ -1,6 +1,10 @@
 # Week 2: loops and conditionals
+from getpass import getpass
 
-password = input("Password to check: ")
+COMMON_PASSWORDS = [
+    "password", "password1", "password123", "123456", "123456789", "qwerty", "abc123", "welcome", "letmein", "admin", "iloveyou"
+]
+password = getpass("Password to check: ")
 
 has_upper = False
 has_lower = False
@@ -42,6 +46,14 @@ if score == 5:
 elif score >= 3:
     rating = "Medium"
 else:
+    rating = "Weak"
+
+if "password" in password.lower() or "123" in password.lower():
+    print("[WARN] Contains a common pattern ('password' or '123').")
+    rating = "Weak"
+
+if password.lower() in COMMON_PASSWORDS:
+    print("[WARN] This password is on the common passwords list.")
     rating = "Weak"
 
 print(f"Rating: {rating}")
