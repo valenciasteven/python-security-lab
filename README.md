@@ -7,7 +7,7 @@ I work in cybersecurity and I'm learning Python by building small security tools
 | --- | --- | --- |
 | 1 | Hello security (setup) | Done |
 | 2 | Password strength checker | Done |
-| 3 | SSH log analyzer | Planned |
+| 3 | SSH log analyzer | Done |
 | 4 | IOC extractor | Planned |
 | 5-6 | File integrity monitor | Planned |
 | 7-8 | Port scanner | Planned |

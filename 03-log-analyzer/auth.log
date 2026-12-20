@@ -1,0 +1,8 @@
+Dec 20 10:01:12 lab sshd[1201]: Failed password for root from 203.0.113.45 port 52311 ssh2
+Dec 20 10:01:15 lab sshd[1201]: Failed password for root from 203.0.113.45 port 52312 ssh2
+Dec 20 10:01:18 lab sshd[1201]: Failed password for admin from 203.0.113.45 port 52313 ssh2
+Dec 20 10:02:40 lab sshd[1250]: Accepted password for steven from 192.0.2.10 port 50100 ssh2
+Dec 20 10:05:01 lab sshd[1302]: Failed password for test from 198.51.100.7 port 41000 ssh2
+Dec 20 10:05:09 lab sshd[1302]: Failed password for test from 198.51.100.7 port 41001 ssh2
+Dec 20 10:06:33 lab sshd[1311]: Failed password for root from 203.0.113.45 port 52320 ssh2
+Dec 20 10:09:50 lab sshd[1340]: Accepted password for steven from 192.0.2.10 port 50101 ssh2
