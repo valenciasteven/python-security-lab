@@ -1,5 +1,15 @@
+failed_counts = {}                                   # NEW
+
 with open("03-log-analyzer/auth.log") as log_file:
     for line in log_file:
         if "Failed password" in line:
-            print(line.strip())
-        
+            words = line.split()
+            from_position = words.index("from")
+            ip = words[from_position + 1]
+
+            if ip in failed_counts:                  # NEW
+                failed_counts[ip] += 1               # NEW
+            else:                                    # NEW
+                failed_counts[ip] = 1                # NEW
+
+print(failed_counts)                                 # NEW
