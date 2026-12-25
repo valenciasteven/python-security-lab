@@ -1,3 +1,4 @@
 - 2026-12-13: Set up Python, VS Code and git. Wrote my first script using f-strings.
 - 2026-12-18: Built a password strength checker (loops, dictionaries, lists, getpass).
 - 2026-12-20: Built an SSH log analyzer that counts failed logins per IP and flags brute-force attempts.
+- 2026-12-24: Built an IOC extractor using regular expressions to pull IPs, emails, URLs and hashes from reports.
