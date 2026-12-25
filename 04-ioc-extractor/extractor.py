@@ -13,3 +13,6 @@ urls = set()
 for url in re.findall(r"https?://\S+", text):
     urls.add(url.rstrip("."))
 print(urls)
+
+hashes = set(re.findall(r"[a-f0-9]{64}", text))
+print(hashes)
